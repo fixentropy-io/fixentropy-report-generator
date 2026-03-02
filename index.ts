@@ -1,4 +1,4 @@
-import type { Report } from '@dragee-io/type/asserter';
+import type { Report } from '@fixentropy-io/type/asserter';
 
 export type ReportBuilder = {
     buildReports: (reports: Report[], filePath: string) => Promise<void>;
