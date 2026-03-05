@@ -1,6 +1,6 @@
-# dragee-report-generator
+# fixentropy-report-generator
 
-Report generator for [dragee-cli](https://github.com/dragee-io/dragee-cli)
+Report generator for [fixentropy-cli](https://github.com/fixentropy-io/fixentropy-cli)
 
 ### JSON
 
@@ -10,7 +10,7 @@ Report generator for [dragee-cli](https://github.com/dragee-io/dragee-cli)
 [
     {
         "namespace": "ddd",
-        "error": "The aggregate \"io.dragee.rules.relation.DrageeOne\" must at least contain a \"ddd/entity\" type dragee"
+        "error": "The aggregate \"io.fixentropy.rules.relation.fixentropyOne\" must at least contain a \"ddd/entity\" type fixentropy"
     }
 ]
 ```
@@ -31,7 +31,7 @@ Report generator for [dragee-cli](https://github.com/dragee-io/dragee-cli)
                     "Success": 6
                     "Errors": 1
             </pre>
-            <ul><li>The aggregate "io.dragee.rules.relation.DrageeOne" must at least contain a "ddd/entity" type dragee</li></ul>
+            <ul><li>The aggregate "io.fixentropy.rules.relation.fixentropyOne" must at least contain a "ddd/entity" type fixentropy</li></ul>
         </div>
         <script type="module">
             import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';

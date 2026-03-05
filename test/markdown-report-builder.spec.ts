@@ -1,6 +1,6 @@
 import { afterAll, afterEach, describe, expect, test } from 'bun:test';
 import { rmdirSync, unlinkSync } from 'node:fs';
-import type { Report } from '@dragee-io/type/asserter';
+import type { Report } from '@fixentropy-io/type/asserter';
 import { MarkdownReportBuilder } from '..';
 
 const expectedResultDir = 'test/expected-result/';
@@ -114,4 +114,4 @@ describe('MarkdownReportBuilder', () => {
     });
 });
 
-const replaceWhitespaces = (str: string) => str.replace(/\s+/g, ' ');
+const replaceWhitespaces = (str: string) => str.replaceAll(/\s+/g, ' ');
